@@ -1,0 +1,144 @@
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286_QuanLyBanHang\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_54286\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\ĐỒ ÁN WINFORM\ThaoTacForm\QuanLyBanHang\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+C:\Users\pnhut\Desktop\HuynhDangQuoc_4286\HuynhDangQuoc_4286\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.AssemblyReference.cache
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_HoaDon.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.frm_ThongKe.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.GenerateResource.cache
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\QuanLyBanHang.csproj.CoreCompileInputs.cache
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+C:\Users\pnhut\Desktop\C#\App Quản lý bán hàng (Quần áo)\ThaoTacForm\obj\Debug\ThaoTacForm.pdb

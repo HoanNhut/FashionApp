@@ -1,0 +1,14 @@
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.exe.config
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\bin\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.csproj.AssemblyReference.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.Properties.Resources.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.csproj.GenerateResource.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.csproj.CoreCompileInputs.cache
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.exe
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.pdb
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DanhMuc.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_SanPham.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_DangNhap.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_QuanLyBanHang.resources
+D:\WFORMC#\ThaoTacForm\ThaoTacForm\obj\Debug\ThaoTacForm.frm_KhachHang.resources

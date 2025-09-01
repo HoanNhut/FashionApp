@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|d:\\\u0111\u1ED3 \u00E1n winform\\thaotacform\\quanlybanhang\\huynhdangquoc_4286\\thaotacform\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|solutionrelative:thaotacform\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|d:\\\u0111\u1ED3 \u00E1n winform\\thaotacform\\quanlybanhang\\huynhdangquoc_4286\\thaotacform\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|solutionrelative:thaotacform\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\thaotacform\\frm_quanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|solutionrelative:thaotacform\\frm_quanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\\u0110\u1ED2 \u00C1N WINFORM\\U_Form\\U_Form\\Form_CoBan\\frm_SinhVien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|d:\\\u0111\u1ED3 \u00E1n winform\\thaotacform\\quanlybanhang\\huynhdangquoc_4286\\thaotacform\\frm_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|solutionrelative:thaotacform\\frm_thongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|d:\\\u0111\u1ED3 \u00E1n winform\\thaotacform\\quanlybanhang\\huynhdangquoc_4286\\thaotacform\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|solutionrelative:thaotacform\\frm_khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|d:\\\u0111\u1ED3 \u00E1n winform\\thaotacform\\quanlybanhang\\huynhdangquoc_4286\\thaotacform\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5764C0DD-D5BE-4A6E-A141-E25FFF3D7EB3}|ThaoTacForm\\QuanLyBanHang.csproj|solutionrelative:thaotacform\\frm_sanpham.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frm_KhachHang.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_KhachHang.cs",
+              "RelativeDocumentMoniker": "ThaoTacForm\\frm_KhachHang.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_KhachHang.cs",
+              "RelativeToolTip": "ThaoTacForm\\frm_KhachHang.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAIAwwBUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T02:25:33.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frm_KhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_KhachHang.cs",
+              "RelativeDocumentMoniker": "ThaoTacForm\\frm_KhachHang.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_KhachHang.cs [Design]",
+              "RelativeToolTip": "ThaoTacForm\\frm_KhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T02:23:48.6Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frm_SanPham.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_SanPham.cs",
+              "RelativeDocumentMoniker": "ThaoTacForm\\frm_SanPham.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_SanPham.cs [Design]*",
+              "RelativeToolTip": "ThaoTacForm\\frm_SanPham.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T02:22:31.495Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frm_ThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_ThongKe.cs",
+              "RelativeDocumentMoniker": "ThaoTacForm\\frm_ThongKe.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_ThongKe.cs [Design]",
+              "RelativeToolTip": "ThaoTacForm\\frm_ThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T02:21:21.062Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frm_SinhVien.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\U_Form\\U_Form\\Form_CoBan\\frm_SinhVien.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\U_Form\\U_Form\\Form_CoBan\\frm_SinhVien.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\U_Form\\U_Form\\Form_CoBan\\frm_SinhVien.cs",
+              "RelativeToolTip": "..\\..\\..\\U_Form\\U_Form\\Form_CoBan\\frm_SinhVien.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwGsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-08T02:15:24.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frm_SanPham.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_SanPham.cs",
+              "RelativeDocumentMoniker": "ThaoTacForm\\frm_SanPham.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_SanPham.cs*",
+              "RelativeToolTip": "ThaoTacForm\\frm_SanPham.cs*",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAQwHwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-07T14:37:52.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frm_QuanLyBanHang.cs [Design]",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_QuanLyBanHang.cs",
+              "RelativeDocumentMoniker": "ThaoTacForm\\frm_QuanLyBanHang.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WINFORM\\ThaoTacForm\\QuanLyBanHang\\HuynhDangQuoc_4286\\ThaoTacForm\\frm_QuanLyBanHang.cs [Design]",
+              "RelativeToolTip": "ThaoTacForm\\frm_QuanLyBanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-04T13:53:57.087Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
